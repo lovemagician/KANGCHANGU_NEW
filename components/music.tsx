@@ -9,7 +9,7 @@ export default function Music() {
       coverSrc: "/images/cloudsoftoday.webp",
       trackList: ["01.색안경", "02.아침", "03.바다와 사람들", "04.조각된 내 마음", "05.침묵", "06.두근두근", "07.기분", "08.지구", "09.감사"],
       credits: ["Produced, Written, Performed, Mixed, Designed by 강찬구", "Mastered by 강경덕 @lamp sound"],
-      youtubeLink1: "https://www.youtube.com/embed/qIfx7ZCVmik?si=M1a6uY0BPyfsG9UG",
+      youtubeLink1: "https://www.youtube.com/embed/6VFBieKA46g?si=GvycKJ_78c3af6R0",
     },
     {
       title: "Hello, World!",
